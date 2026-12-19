@@ -4,12 +4,12 @@
         "email": "rexdebasishborah@gmail.com",
         "github": "debasish14",
         "linkedin": "debasish-borah",
-        "location": "India"
+        "location": "Bengaluru, Karnataka"
     },
     "education": [
         {
             "institution": "Manipal University Jaipur",
-            "degree": "B.Tech (Hons.) Computer Science and Engineering",
+            "degree": "B.Tech (Hons.) in Computer Science and Engineering",
             "specialization": "IoT and Intelligent Systems",
             "start": "2021-10",
             "end": "2025-07"
@@ -17,83 +17,90 @@
     ],
     "experience": [
         {
-            "role": "Digital Specialist Engineer",
+            "role": "Digital Specialist Engineer (Data Engineering)",
             "company": "Infosys",
             "start": "2025-08",
             "end": "Present",
             "highlights": [
-                "Underwent intensive training in big data engineering, building hands-on expertise in distributed computing and data pipeline design",
-                "Developing and optimizing ETL pipelines using Apache Spark, Kafka, MongoDB, and SQL for large-scale data processing and real-time streaming",
-                "Working with Azure cloud services and Databricks to design, deploy, and manage scalable data workflows and analytics solutions"
+                "Migrated 40 Teradata SQL and 2 SAS workloads to parameterized Azure Databricks notebooks for a global FMCG client.",
+                "Implemented watermark-based incremental ingestion and Delta Lake transformations, processing 100K–200K records per load against tables containing billions of records.",
+                "Developed and orchestrated ETL pipelines using Azure Data Factory and Databricks to refresh approximately 800K records across a rolling seven-day window for business reporting.",
+                "Performed source-to-target reconciliation, composite-key validation, and root-cause analysis to resolve discrepancies between Teradata and Databricks.",
+                "Owned end-to-end production delivery of two business reporting workloads, including pipeline dependencies, Git-based CI/CD, user acceptance testing, and cutover."
             ]
         }
     ],
     "projects": [
         {
-            "name": "Personal Health Insights Pipeline",
+            "name": "Apple Health Analytics Pipeline",
             "stack": [
-                "Spark",
-                "Plotly",
-                "Data Processing"
-            ],
-            "description": "Pipeline for Apple Watch health metrics with automated insights"
-        },
-        {
-            "name": "Financial Analytics Dashboard",
-            "stack": [
+                "Python",
+                "DuckDB",
                 "Flask",
-                "Pandas",
-                "Plotly",
-                "ML"
+                "React",
+                "AWS"
             ],
-            "description": "Real-time stock dashboard with predictive modeling"
+            "description": "Built a medallion pipeline that streams Apple Health XML exports into DuckDB. Incremental loads, source-aware deduplication, and date-range backfills handle overlapping device records and historical corrections. A Flask API serves aggregated metrics to a React dashboard on AWS."
         },
         {
-            "name": "RFID Equipment Tracking System",
+            "name": "Real-Time Market Data Platform",
             "stack": [
-                "React",
-                "Firebase",
-                "Raspberry Pi",
-                "RFID"
+                "Kafka",
+                "PySpark",
+                "AWS S3",
+                "Glue",
+                "Athena",
+                "PostgreSQL"
             ],
-            "description": "Automated lab asset tracking system"
+            "description": "Streamed live cryptocurrency trades from a public WebSocket API into Kafka by trading pair. Used PySpark Structured Streaming to compute one-minute price and volume summaries, handle late trades, and recover from checkpoints. Stored trades and summaries as partitioned Parquet in S3 and queried them through AWS Glue Data Catalog and Athena."
+        },
+        {
+            "name": "AI-Powered Data Reliability Agent",
+            "stack": [
+                "Python",
+                "LangGraph",
+                "MCP",
+                "ChromaDB",
+                "Ollama"
+            ],
+            "description": "Built a LangGraph agent with a local LLM to investigate pipeline failures, schema changes, and stale data. The agent uses read-only MCP tools and retrieves runbooks and incident reports from ChromaDB. Built a simulator to compare agent recommendations with rule-based recovery on diagnostic accuracy, tool calls, and unnecessary retries."
         }
     ],
     "skills": {
         "languages": [
             "Python",
-            "Java",
-            "C/C++",
-            "JavaScript",
             "SQL",
-            "HTML",
-            "CSS"
+            "Java"
+        ],
+        "data_engineering": [
+            "Apache Spark (PySpark)",
+            "Apache Kafka",
+            "Airflow",
+            "Delta Lake",
+            "ETL/ELT",
+            "Data Warehousing"
+        ],
+        "cloud_platforms": [
+            "Azure Databricks",
+            "Azure Data Factory",
+            "ADLS Gen2",
+            "AWS"
         ],
         "databases": [
+            "Teradata",
             "MySQL",
+            "DuckDB",
             "MongoDB"
         ],
-        "cloud_devops": [
-            "Azure",
-            "Databricks",
-            "Docker",
-            "Kubernetes",
-            "Spark",
-            "Kafka"
-        ],
-        "tools": [
+        "developer_tools": [
             "Git",
-            "GitHub"
-        ],
-        "os": [
-            "macOS",
-            "Windows",
-            "Unix"
+            "Azure DevOps",
+            "Linux/Unix"
         ]
     },
     "certifications": [
         "Databricks Certified Data Engineer Associate",
-        "MongoDB SI Associate",
+        "Claude Certified Developer – Foundations",
         "Infosys Certified PySpark Associate"
     ]
 }
